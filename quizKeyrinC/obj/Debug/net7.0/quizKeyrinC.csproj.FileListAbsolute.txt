@@ -1,0 +1,14 @@
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\bin\Debug\net7.0\quizKeyrinC.exe
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\bin\Debug\net7.0\quizKeyrinC.deps.json
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\bin\Debug\net7.0\quizKeyrinC.runtimeconfig.json
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\bin\Debug\net7.0\quizKeyrinC.dll
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\bin\Debug\net7.0\quizKeyrinC.pdb
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\quizKeyrinC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\quizKeyrinC.AssemblyInfoInputs.cache
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\quizKeyrinC.AssemblyInfo.cs
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\quizKeyrinC.csproj.CoreCompileInputs.cache
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\quizKeyrinC.dll
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\refint\quizKeyrinC.dll
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\quizKeyrinC.pdb
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\quizKeyrinC.genruntimeconfig.cache
+C:\Users\castr\source\repos\quizKeyrinC\quizKeyrinC\obj\Debug\net7.0\ref\quizKeyrinC.dll
